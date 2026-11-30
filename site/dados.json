@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-11-27T19:51-03:00",
+  "atualizado_em": "2026-11-30T20:02-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-11-27",
+    "data": "2026-11-30",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -1701,8 +1701,8 @@
     ]
   },
   "focus": {
-    "coleta_ate": "2026-11-19",
-    "coleta_anterior": "2026-11-13",
+    "coleta_ate": "2026-11-27",
+    "coleta_anterior": "2026-11-19",
     "anos": [
       2026,
       2027,
@@ -1714,16 +1714,16 @@
         "valores": [
           {
             "ano": 2026,
-            "mediana": 5.15,
-            "variacao": 0.04,
+            "mediana": 5.17,
+            "variacao": 0.02,
             "minimo": 4.75,
             "maximo": 5.64,
             "respondentes": 147
           },
           {
             "ano": 2027,
-            "mediana": 5.12,
-            "variacao": 0.12,
+            "mediana": 5.19,
+            "variacao": 0.07,
             "minimo": 3.5,
             "maximo": 6.5,
             "respondentes": 146
@@ -1734,7 +1734,7 @@
             "variacao": 0.0,
             "minimo": 3.0,
             "maximo": 6.0,
-            "respondentes": 134
+            "respondentes": 135
           }
         ]
       },
@@ -1745,25 +1745,25 @@
             "ano": 2026,
             "mediana": 13.75,
             "variacao": 0.0,
-            "minimo": 13.25,
+            "minimo": 13.5,
             "maximo": 13.75,
-            "respondentes": 145
+            "respondentes": 144
           },
           {
             "ano": 2027,
             "mediana": 13.0,
-            "variacao": 0.25,
-            "minimo": 10.5,
+            "variacao": 0.0,
+            "minimo": 10.75,
             "maximo": 15.0,
-            "respondentes": 144
+            "respondentes": 143
           },
           {
             "ano": 2028,
-            "mediana": 11.0,
-            "variacao": 0.0,
+            "mediana": 11.25,
+            "variacao": 0.25,
             "minimo": 9.5,
             "maximo": 15.0,
-            "respondentes": 126
+            "respondentes": 127
           }
         ]
       },
@@ -1773,26 +1773,26 @@
           {
             "ano": 2026,
             "mediana": 1.7,
-            "variacao": -0.02,
+            "variacao": 0.0,
             "minimo": 1.43,
             "maximo": 2.28,
-            "respondentes": 119
+            "respondentes": 116
           },
           {
             "ano": 2027,
-            "mediana": 1.0,
-            "variacao": -0.02,
+            "mediana": 0.9,
+            "variacao": -0.1,
             "minimo": -0.33,
             "maximo": 2.38,
-            "respondentes": 118
+            "respondentes": 115
           },
           {
             "ano": 2028,
-            "mediana": 1.71,
-            "variacao": -0.09,
+            "mediana": 1.7,
+            "variacao": -0.01,
             "minimo": 0.5,
             "maximo": 2.8,
-            "respondentes": 90
+            "respondentes": 89
           }
         ]
       },
@@ -1801,27 +1801,27 @@
         "valores": [
           {
             "ano": 2026,
-            "mediana": 5.55,
-            "variacao": 0.15,
-            "minimo": 4.9,
+            "mediana": 5.6,
+            "variacao": 0.05,
+            "minimo": 5.08,
             "maximo": 6.0,
-            "respondentes": 121
+            "respondentes": 120
           },
           {
             "ano": 2027,
             "mediana": 5.5,
-            "variacao": 0.05,
+            "variacao": 0.0,
             "minimo": 4.8,
             "maximo": 6.3,
-            "respondentes": 120
+            "respondentes": 119
           },
           {
             "ano": 2028,
-            "mediana": 5.5,
-            "variacao": 0.02,
+            "mediana": 5.51,
+            "variacao": 0.01,
             "minimo": 4.7,
-            "maximo": 6.52,
-            "respondentes": 95
+            "maximo": 6.65,
+            "respondentes": 97
           }
         ]
       }
@@ -1829,10 +1829,6 @@
     "historico": {
       "IPCA": {
         "2026": [
-          {
-            "data": "2025-11-21",
-            "mediana": 4.18
-          },
           {
             "data": "2025-11-28",
             "mediana": 4.17
@@ -2040,13 +2036,13 @@
           {
             "data": "2026-11-19",
             "mediana": 5.15
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 5.17
           }
         ],
         "2027": [
-          {
-            "data": "2025-11-21",
-            "mediana": 3.8
-          },
           {
             "data": "2025-11-28",
             "mediana": 3.8
@@ -2254,13 +2250,13 @@
           {
             "data": "2026-11-19",
             "mediana": 5.12
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 5.19
           }
         ],
         "2028": [
-          {
-            "data": "2025-11-21",
-            "mediana": 3.5
-          },
           {
             "data": "2025-11-28",
             "mediana": 3.5
@@ -2468,15 +2464,15 @@
           {
             "data": "2026-11-19",
             "mediana": 4.0
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 4.0
           }
         ]
       },
       "Selic": {
         "2026": [
-          {
-            "data": "2025-11-21",
-            "mediana": 12.0
-          },
           {
             "data": "2025-11-28",
             "mediana": 12.0
@@ -2684,13 +2680,13 @@
           {
             "data": "2026-11-19",
             "mediana": 13.75
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 13.75
           }
         ],
         "2027": [
-          {
-            "data": "2025-11-21",
-            "mediana": 10.5
-          },
           {
             "data": "2025-11-28",
             "mediana": 10.5
@@ -2898,13 +2894,13 @@
           {
             "data": "2026-11-19",
             "mediana": 13.0
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 13.0
           }
         ],
         "2028": [
-          {
-            "data": "2025-11-21",
-            "mediana": 9.75
-          },
           {
             "data": "2025-11-28",
             "mediana": 9.5
@@ -3112,15 +3108,15 @@
           {
             "data": "2026-11-19",
             "mediana": 11.0
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 11.25
           }
         ]
       },
       "PIB Total": {
         "2026": [
-          {
-            "data": "2025-11-21",
-            "mediana": 1.78
-          },
           {
             "data": "2025-11-28",
             "mediana": 1.78
@@ -3328,13 +3324,13 @@
           {
             "data": "2026-11-19",
             "mediana": 1.7
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 1.7
           }
         ],
         "2027": [
-          {
-            "data": "2025-11-21",
-            "mediana": 1.88
-          },
           {
             "data": "2025-11-28",
             "mediana": 1.83
@@ -3542,13 +3538,13 @@
           {
             "data": "2026-11-19",
             "mediana": 1.0
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 0.9
           }
         ],
         "2028": [
-          {
-            "data": "2025-11-21",
-            "mediana": 2.0
-          },
           {
             "data": "2025-11-28",
             "mediana": 2.0
@@ -3756,15 +3752,15 @@
           {
             "data": "2026-11-19",
             "mediana": 1.71
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 1.7
           }
         ]
       },
       "Câmbio": {
         "2026": [
-          {
-            "data": "2025-11-21",
-            "mediana": 5.5
-          },
           {
             "data": "2025-11-28",
             "mediana": 5.5
@@ -3972,13 +3968,13 @@
           {
             "data": "2026-11-19",
             "mediana": 5.55
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 5.6
           }
         ],
         "2027": [
-          {
-            "data": "2025-11-21",
-            "mediana": 5.5
-          },
           {
             "data": "2025-11-28",
             "mediana": 5.5
@@ -4186,13 +4182,13 @@
           {
             "data": "2026-11-19",
             "mediana": 5.5
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 5.5
           }
         ],
         "2028": [
-          {
-            "data": "2025-11-21",
-            "mediana": 5.5
-          },
           {
             "data": "2025-11-28",
             "mediana": 5.5
@@ -4400,29 +4396,33 @@
           {
             "data": "2026-11-19",
             "mediana": 5.5
+          },
+          {
+            "data": "2026-11-27",
+            "mediana": 5.51
           }
         ]
       }
     },
     "ipca_12m": {
-      "data": "2026-11-19",
-      "mediana": 5.41
+      "data": "2026-11-27",
+      "mediana": 5.42
     },
     "reunioes": [
       {
         "reuniao": "R8/2026",
         "mediana": 13.75,
         "anterior": 13.75,
-        "minimo": 13.25,
+        "minimo": 13.5,
         "maximo": 13.75,
-        "respondentes": 145
+        "respondentes": 144
       },
       {
         "reuniao": "R1/2027",
         "mediana": 13.75,
         "anterior": 13.75,
         "minimo": 13.0,
-        "maximo": 13.75,
+        "maximo": 14.0,
         "respondentes": 140
       },
       {
@@ -4437,7 +4437,7 @@
         "reuniao": "R3/2027",
         "mediana": 13.75,
         "anterior": 13.75,
-        "minimo": 12.25,
+        "minimo": 12.5,
         "maximo": 14.75,
         "respondentes": 140
       },
@@ -4445,65 +4445,65 @@
         "reuniao": "R4/2027",
         "mediana": 13.75,
         "anterior": 13.75,
-        "minimo": 11.75,
+        "minimo": 12.0,
         "maximo": 15.0,
         "respondentes": 140
       },
       {
         "reuniao": "R5/2027",
-        "mediana": 13.5,
+        "mediana": 13.62,
         "anterior": 13.5,
-        "minimo": 11.5,
+        "minimo": 11.75,
         "maximo": 15.0,
         "respondentes": 140
       },
       {
         "reuniao": "R6/2027",
-        "mediana": 13.25,
+        "mediana": 13.5,
         "anterior": 13.25,
-        "minimo": 11.0,
+        "minimo": 11.25,
         "maximo": 15.0,
         "respondentes": 139
       },
       {
         "reuniao": "R7/2027",
-        "mediana": 13.0,
+        "mediana": 13.25,
         "anterior": 13.0,
-        "minimo": 10.5,
+        "minimo": 11.0,
         "maximo": 15.0,
         "respondentes": 139
       },
       {
         "reuniao": "R8/2027",
         "mediana": 13.0,
-        "anterior": 12.75,
-        "minimo": 10.5,
+        "anterior": 13.0,
+        "minimo": 10.75,
         "maximo": 15.0,
-        "respondentes": 144
+        "respondentes": 143
       },
       {
         "reuniao": "R1/2028",
         "mediana": 12.75,
-        "anterior": 12.5,
+        "anterior": 12.75,
         "minimo": 10.5,
         "maximo": 14.75,
-        "respondentes": 126
+        "respondentes": 127
       },
       {
         "reuniao": "R2/2028",
         "mediana": 12.5,
-        "anterior": 12.25,
+        "anterior": 12.5,
         "minimo": 10.0,
         "maximo": 14.75,
-        "respondentes": 126
+        "respondentes": 127
       },
       {
         "reuniao": "R3/2028",
         "mediana": 12.25,
-        "anterior": 12.0,
+        "anterior": 12.25,
         "minimo": 10.0,
         "maximo": 15.0,
-        "respondentes": 126
+        "respondentes": 127
       },
       {
         "reuniao": "R4/2028",
@@ -4511,23 +4511,23 @@
         "anterior": 12.0,
         "minimo": 10.0,
         "maximo": 15.0,
-        "respondentes": 126
+        "respondentes": 127
       },
       {
         "reuniao": "R5/2028",
         "mediana": 12.0,
-        "anterior": 11.75,
+        "anterior": 12.0,
         "minimo": 9.75,
         "maximo": 15.0,
-        "respondentes": 125
+        "respondentes": 126
       },
       {
         "reuniao": "R6/2028",
-        "mediana": 11.62,
-        "anterior": 11.5,
+        "mediana": 11.75,
+        "anterior": 11.62,
         "minimo": 9.5,
         "maximo": 15.0,
-        "respondentes": 124
+        "respondentes": 125
       },
       {
         "reuniao": "R7/2028",
@@ -4535,15 +4535,15 @@
         "anterior": 11.5,
         "minimo": 9.5,
         "maximo": 15.0,
-        "respondentes": 83
+        "respondentes": 97
       }
     ]
   },
   "ibovespa": {
     "fonte": "B3",
-    "fechamento": 176573.35,
-    "data": "2026-11-27",
-    "var_ano": 9.59,
+    "fechamento": 178348.24,
+    "data": "2026-11-30",
+    "var_ano": 10.69,
     "maxima_12m": {
       "valor": 209066.9,
       "data": "2026-10-09"
@@ -4616,15 +4616,11 @@
       },
       {
         "ano": 2026,
-        "fechamento": 176573.35,
-        "retorno": 9.59
+        "fechamento": 178348.24,
+        "retorno": 10.69
       }
     ],
     "ultimos_dias": [
-      {
-        "data": "2026-10-15",
-        "valor": 204324.26
-      },
       {
         "data": "2026-10-16",
         "valor": 205430.33
@@ -4740,16 +4736,16 @@
       {
         "data": "2026-11-27",
         "valor": 176573.35
+      },
+      {
+        "data": "2026-11-30",
+        "valor": 178348.24
       }
     ],
     "volatilidade": {
       "janela": 21,
-      "atual": 28.66,
+      "atual": 27.03,
       "historico": [
-        {
-          "data": "2026-06-09",
-          "valor": 15.85
-        },
         {
           "data": "2026-06-10",
           "valor": 15.62
@@ -5225,18 +5221,22 @@
         {
           "data": "2026-11-27",
           "valor": 28.66
+        },
+        {
+          "data": "2026-11-30",
+          "valor": 27.03
         }
       ],
       "mediana_desde_2000": 21.88,
-      "p90_desde_2000": 36.59,
-      "percentil_atual": 77.0,
+      "p90_desde_2000": 36.58,
+      "percentil_atual": 71.0,
       "maxima_desde_2000": 129.3
     }
   },
   "economia": {
     "dolar": {
-      "valor": 5.543,
-      "data": "2026-11-27",
+      "valor": 5.5501,
+      "data": "2026-11-30",
       "historico": [
         {
           "mes": "2024-12",
@@ -5332,7 +5332,7 @@
         },
         {
           "mes": "2026-11",
-          "valor": 5.543
+          "valor": 5.5501
         }
       ]
     },
@@ -5540,10 +5540,6 @@
     "divida": {
       "historico": [
         {
-          "mes": "2024-10",
-          "valor": 77.38
-        },
-        {
           "mes": "2024-11",
           "valor": 77.5
         },
@@ -5634,6 +5630,10 @@
         {
           "mes": "2026-09",
           "valor": 82.95
+        },
+        {
+          "mes": "2026-10",
+          "valor": 83.7
         }
       ]
     },
@@ -6544,33 +6544,33 @@
     ]
   },
   "resumo_semana": {
-    "coleta": "2026-11-19",
-    "texto": "No Focus com coleta até 19/11, as maiores mudanças foram: Selic de 2027 subiu de 12,75% para 13,00%; câmbio de 2026 subiu de R$ 5,40 para R$ 5,55; IPCA de 2027 subiu de 5,00% para 5,12%. A inflação esperada segue acima do teto de 4,5% em 2026 e 2027."
+    "coleta": "2026-11-27",
+    "texto": "No Focus com coleta até 27/11, as maiores mudanças foram: Selic de 2028 subiu de 11,00% para 11,25%; PIB de 2027 caiu de 1,00% para 0,90%; IPCA de 2027 subiu de 5,12% para 5,19%. A inflação esperada segue acima do teto de 4,5% em 2026 e 2027."
   },
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-11-27T19:51-03:00"
+      "atualizado_em": "2026-11-30T20:02-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-11-27T19:51-03:00"
+      "atualizado_em": "2026-11-30T20:02-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-11-27T19:51-03:00"
+      "atualizado_em": "2026-11-30T20:02-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-11-27T19:51-03:00"
+      "atualizado_em": "2026-11-30T20:02-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-11-27T19:51-03:00"
+      "atualizado_em": "2026-11-30T20:02-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-11-27T19:51-03:00"
+      "atualizado_em": "2026-11-30T20:02-03:00"
     },
     "tesouro": {
       "ok": false,
