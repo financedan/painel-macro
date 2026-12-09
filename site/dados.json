@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-08T04:27-03:00",
+  "atualizado_em": "2026-12-09T03:30-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-08",
+    "data": "2026-12-09",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -4545,9 +4545,9 @@
   },
   "ibovespa": {
     "fonte": "B3",
-    "fechamento": 168866.78,
-    "data": "2026-12-07",
-    "var_ano": 4.8,
+    "fechamento": 167726.17,
+    "data": "2026-12-08",
+    "var_ano": 4.1,
     "maxima_12m": {
       "valor": 209066.9,
       "data": "2026-10-09"
@@ -4620,15 +4620,11 @@
       },
       {
         "ano": 2026,
-        "fechamento": 168866.78,
-        "retorno": 4.8
+        "fechamento": 167726.17,
+        "retorno": 4.1
       }
     ],
     "ultimos_dias": [
-      {
-        "data": "2026-10-23",
-        "valor": 205082.56
-      },
       {
         "data": "2026-10-26",
         "valor": 176608.23
@@ -4744,16 +4740,16 @@
       {
         "data": "2026-12-07",
         "valor": 168866.78
+      },
+      {
+        "data": "2026-12-08",
+        "valor": 167726.17
       }
     ],
     "volatilidade": {
       "janela": 21,
-      "atual": 27.62,
+      "atual": 27.32,
       "historico": [
-        {
-          "data": "2026-06-17",
-          "valor": 15.78
-        },
         {
           "data": "2026-06-18",
           "valor": 15.06
@@ -5229,18 +5225,22 @@
         {
           "data": "2026-12-07",
           "valor": 27.62
+        },
+        {
+          "data": "2026-12-08",
+          "valor": 27.32
         }
       ],
       "mediana_desde_2000": 21.89,
       "p90_desde_2000": 36.58,
-      "percentil_atual": 73.0,
+      "percentil_atual": 72.0,
       "maxima_desde_2000": 129.3
     }
   },
   "economia": {
     "dolar": {
-      "valor": 5.6706,
-      "data": "2026-12-07",
+      "valor": 5.7726,
+      "data": "2026-12-08",
       "historico": [
         {
           "mes": "2025-01",
@@ -5336,7 +5336,7 @@
         },
         {
           "mes": "2026-12",
-          "valor": 5.6706
+          "valor": 5.7726
         }
       ]
     },
@@ -5752,10 +5752,10 @@
   },
   "tesouro": {
     "atual": {
-      "data": "2026-12-04",
-      "real": 7.55,
-      "prefixado": 14.52,
-      "implicita": 6.48,
+      "data": "2026-12-07",
+      "real": 7.53,
+      "prefixado": 14.47,
+      "implicita": 6.45,
       "venc_ipca": "2032-08-15",
       "venc_pre": "2032-01-01"
     },
@@ -6544,6 +6544,11 @@
         "data": "2026-12-04",
         "real": 7.55,
         "implicita": 6.48
+      },
+      {
+        "data": "2026-12-07",
+        "real": 7.53,
+        "implicita": 6.45
       }
     ]
   },
@@ -6554,31 +6559,31 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-08T04:27-03:00"
+      "atualizado_em": "2026-12-09T03:30-03:00"
     }
   },
   "erros": []
