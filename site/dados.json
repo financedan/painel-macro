@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T08:26-03:00",
+  "atualizado_em": "2026-12-12T08:44-03:00",
   "selic": {
     "valor": 13.75,
     "data": "2026-12-11",
@@ -1637,70 +1637,70 @@
     ]
   },
   "ipca_grupos": {
-    "mes": "2026-10",
+    "mes": "2026-11",
     "itens": [
       {
         "nome": "Alimentação e bebidas",
-        "mes": 1.04,
-        "peso": 21.511,
-        "doze_meses": 5.73,
-        "contribuicao_mes": 0.22
+        "mes": 1.7,
+        "peso": 21.7017,
+        "doze_meses": 7.54,
+        "contribuicao_mes": 0.37
       },
       {
         "nome": "Transportes",
-        "mes": -0.59,
-        "peso": 20.1739,
-        "doze_meses": 3.2,
-        "contribuicao_mes": -0.12
+        "mes": -0.37,
+        "peso": 20.0293,
+        "doze_meses": 2.6,
+        "contribuicao_mes": -0.07
       },
       {
         "nome": "Habitação",
-        "mes": -0.51,
-        "peso": 15.4865,
-        "doze_meses": 4.01,
-        "contribuicao_mes": -0.08
+        "mes": 0.31,
+        "peso": 15.3857,
+        "doze_meses": 3.79,
+        "contribuicao_mes": 0.05
       },
       {
         "nome": "Saúde e cuidados pessoais",
-        "mes": 0.09,
-        "peso": 13.7391,
-        "doze_meses": 5.42,
-        "contribuicao_mes": 0.01
+        "mes": -0.31,
+        "peso": 13.7292,
+        "doze_meses": 5.14,
+        "contribuicao_mes": -0.04
       },
       {
         "nome": "Despesas pessoais",
-        "mes": 0.36,
-        "peso": 10.3488,
-        "doze_meses": 5.8,
-        "contribuicao_mes": 0.04
+        "mes": 0.63,
+        "peso": 10.3714,
+        "doze_meses": 5.65,
+        "contribuicao_mes": 0.07
       },
       {
         "nome": "Educação",
-        "mes": 0.07,
-        "peso": 6.1605,
-        "doze_meses": 5.96,
+        "mes": 0.0,
+        "peso": 6.1557,
+        "doze_meses": 5.95,
         "contribuicao_mes": 0.0
       },
       {
         "nome": "Vestuário",
-        "mes": 0.38,
-        "peso": 4.6124,
-        "doze_meses": 3.21,
-        "contribuicao_mes": 0.02
+        "mes": -0.09,
+        "peso": 4.6231,
+        "doze_meses": 2.62,
+        "contribuicao_mes": -0.0
       },
       {
         "nome": "Comunicação",
-        "mes": 0.71,
-        "peso": 4.5028,
-        "doze_meses": 3.68,
-        "contribuicao_mes": 0.03
+        "mes": 0.53,
+        "peso": 4.5285,
+        "doze_meses": 4.44,
+        "contribuicao_mes": 0.02
       },
       {
         "nome": "Artigos de residência",
-        "mes": 0.44,
-        "peso": 3.4652,
-        "doze_meses": 2.88,
-        "contribuicao_mes": 0.02
+        "mes": -0.61,
+        "peso": 3.4754,
+        "doze_meses": 3.29,
+        "contribuicao_mes": -0.02
       }
     ]
   },
@@ -4545,9 +4545,9 @@
   },
   "ibovespa": {
     "fonte": "B3",
-    "fechamento": 165566.43,
-    "data": "2026-12-10",
-    "var_ano": 2.76,
+    "fechamento": 165174.38,
+    "data": "2026-12-11",
+    "var_ano": 2.51,
     "maxima_12m": {
       "valor": 209066.9,
       "data": "2026-10-09"
@@ -4620,15 +4620,11 @@
       },
       {
         "ano": 2026,
-        "fechamento": 165566.43,
-        "retorno": 2.76
+        "fechamento": 165174.38,
+        "retorno": 2.51
       }
     ],
     "ultimos_dias": [
-      {
-        "data": "2026-10-28",
-        "valor": 171006.1
-      },
       {
         "data": "2026-10-29",
         "valor": 169186.42
@@ -4744,16 +4740,16 @@
       {
         "data": "2026-12-10",
         "valor": 165566.43
+      },
+      {
+        "data": "2026-12-11",
+        "valor": 165174.38
       }
     ],
     "volatilidade": {
       "janela": 21,
-      "atual": 26.56,
+      "atual": 26.47,
       "historico": [
-        {
-          "data": "2026-06-22",
-          "valor": 14.25
-        },
         {
           "data": "2026-06-23",
           "valor": 14.27
@@ -5229,6 +5225,10 @@
         {
           "data": "2026-12-10",
           "valor": 26.56
+        },
+        {
+          "data": "2026-12-11",
+          "valor": 26.47
         }
       ],
       "mediana_desde_2000": 21.89,
@@ -5752,10 +5752,10 @@
   },
   "tesouro": {
     "atual": {
-      "data": "2026-12-10",
+      "data": "2026-12-11",
       "real": 7.53,
-      "prefixado": 14.41,
-      "implicita": 6.4,
+      "prefixado": 14.36,
+      "implicita": 6.35,
       "venc_ipca": "2032-08-15",
       "venc_pre": "2032-01-01"
     },
@@ -6541,9 +6541,9 @@
         "implicita": 6.48
       },
       {
-        "data": "2026-12-10",
+        "data": "2026-12-11",
         "real": 7.53,
-        "implicita": 6.4
+        "implicita": 6.35
       }
     ]
   },
@@ -6553,33 +6553,40 @@
   },
   "fontes": {
     "selic_e_ipca": {
-      "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-11T08:26-03:00",
+      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
     },
     "inflacao_mensal": {
-      "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-11T08:26-03:00",
+      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "atualizado_em": "2026-12-12T08:44-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "atualizado_em": "2026-12-12T08:44-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "atualizado_em": "2026-12-12T08:44-03:00"
     },
     "economia": {
-      "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-11T08:26-03:00",
+      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-11T08:26-03:00"
+      "atualizado_em": "2026-12-12T08:44-03:00"
     }
   },
-  "erros": []
+  "erros": [
+    "selic_e_ipca: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados",
+    "inflacao_mensal: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados",
+    "economia: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados"
+  ]
 }
