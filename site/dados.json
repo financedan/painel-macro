@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-12T08:44-03:00",
+  "atualizado_em": "2026-12-15T12:56-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-11",
+    "data": "2026-12-15",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -792,8 +792,8 @@
     ]
   },
   "ipca12m": {
-    "valor": 4.63,
-    "mes": "2026-10",
+    "valor": 4.82,
+    "mes": "2026-11",
     "historico": [
       {
         "mes": "2017-01",
@@ -1266,6 +1266,10 @@
       {
         "mes": "2026-10",
         "valor": 4.63
+      },
+      {
+        "mes": "2026-11",
+        "valor": 4.82
       }
     ]
   },
@@ -1319,19 +1323,15 @@
       {
         "ano": 2026,
         "selic": 13.75,
-        "ipca": 4.63
+        "ipca": 4.82
       }
     ]
   },
   "ipca_mensal": {
-    "mes": "2026-10",
-    "valor": 0.14,
-    "acumulado_ano": 4.1,
+    "mes": "2026-11",
+    "valor": 0.36,
+    "acumulado_ano": 4.47,
     "historico": [
-      {
-        "mes": "2023-11",
-        "valor": 0.28
-      },
       {
         "mes": "2023-12",
         "valor": 0.56
@@ -1471,6 +1471,10 @@
       {
         "mes": "2026-10",
         "valor": 0.14
+      },
+      {
+        "mes": "2026-11",
+        "valor": 0.36
       }
     ]
   },
@@ -1490,10 +1494,6 @@
       28750
     ],
     "historico": [
-      {
-        "mes": "2023-11",
-        "valor": 4.56
-      },
       {
         "mes": "2023-12",
         "valor": 4.34
@@ -1633,6 +1633,10 @@
       {
         "mes": "2026-10",
         "valor": 4.5
+      },
+      {
+        "mes": "2026-11",
+        "valor": 4.45
       }
     ]
   },
@@ -4545,9 +4549,9 @@
   },
   "ibovespa": {
     "fonte": "B3",
-    "fechamento": 165174.38,
-    "data": "2026-12-11",
-    "var_ano": 2.51,
+    "fechamento": 163550.43,
+    "data": "2026-12-14",
+    "var_ano": 1.51,
     "maxima_12m": {
       "valor": 209066.9,
       "data": "2026-10-09"
@@ -4620,15 +4624,11 @@
       },
       {
         "ano": 2026,
-        "fechamento": 165174.38,
-        "retorno": 2.51
+        "fechamento": 163550.43,
+        "retorno": 1.51
       }
     ],
     "ultimos_dias": [
-      {
-        "data": "2026-10-29",
-        "valor": 169186.42
-      },
       {
         "data": "2026-10-30",
         "valor": 167921.8
@@ -4744,16 +4744,16 @@
       {
         "data": "2026-12-11",
         "valor": 165174.38
+      },
+      {
+        "data": "2026-12-14",
+        "valor": 163550.43
       }
     ],
     "volatilidade": {
       "janela": 21,
-      "atual": 26.47,
+      "atual": 26.61,
       "historico": [
-        {
-          "data": "2026-06-23",
-          "valor": 14.27
-        },
         {
           "data": "2026-06-24",
           "valor": 13.78
@@ -5229,6 +5229,10 @@
         {
           "data": "2026-12-11",
           "valor": 26.47
+        },
+        {
+          "data": "2026-12-14",
+          "valor": 26.61
         }
       ],
       "mediana_desde_2000": 21.89,
@@ -5239,8 +5243,8 @@
   },
   "economia": {
     "dolar": {
-      "valor": 5.7344,
-      "data": "2026-12-10",
+      "valor": 5.7686,
+      "data": "2026-12-14",
       "historico": [
         {
           "mes": "2025-01",
@@ -5336,16 +5340,12 @@
         },
         {
           "mes": "2026-12",
-          "valor": 5.7344
+          "valor": 5.7686
         }
       ]
     },
     "ibcbr": {
       "historico": [
-        {
-          "mes": "2024-10",
-          "valor": 3.46
-        },
         {
           "mes": "2024-11",
           "valor": 3.57
@@ -5360,39 +5360,39 @@
         },
         {
           "mes": "2025-02",
-          "valor": 3.52
+          "valor": 3.53
         },
         {
           "mes": "2025-03",
-          "valor": 3.82
+          "valor": 3.83
         },
         {
           "mes": "2025-04",
-          "valor": 4.16
+          "valor": 4.18
         },
         {
           "mes": "2025-05",
-          "valor": 4.16
+          "valor": 4.18
         },
         {
           "mes": "2025-06",
-          "valor": 3.99
+          "valor": 4.01
         },
         {
           "mes": "2025-07",
-          "valor": 3.77
+          "valor": 3.79
         },
         {
           "mes": "2025-08",
-          "valor": 3.52
+          "valor": 3.53
         },
         {
           "mes": "2025-09",
-          "valor": 3.12
+          "valor": 3.13
         },
         {
           "mes": "2025-10",
-          "valor": 2.72
+          "valor": 2.73
         },
         {
           "mes": "2025-11",
@@ -5404,39 +5404,43 @@
         },
         {
           "mes": "2026-01",
-          "valor": 2.31
+          "valor": 2.29
         },
         {
           "mes": "2026-02",
-          "valor": 2.18
+          "valor": 2.16
         },
         {
           "mes": "2026-03",
-          "valor": 1.81
+          "valor": 1.79
         },
         {
           "mes": "2026-04",
-          "valor": 1.54
+          "valor": 1.52
         },
         {
           "mes": "2026-05",
-          "valor": 1.47
+          "valor": 1.45
         },
         {
           "mes": "2026-06",
-          "valor": 1.42
+          "valor": 1.39
         },
         {
           "mes": "2026-07",
-          "valor": 1.41
+          "valor": 1.39
         },
         {
           "mes": "2026-08",
-          "valor": 1.38
+          "valor": 1.37
         },
         {
           "mes": "2026-09",
           "valor": 1.39
+        },
+        {
+          "mes": "2026-10",
+          "valor": 1.43
         }
       ],
       "nota": "variação da média de 12 meses contra os 12 meses anteriores"
@@ -5545,7 +5549,7 @@
       "historico": [
         {
           "mes": "2024-11",
-          "valor": 77.5
+          "valor": 77.51
         },
         {
           "mes": "2024-12",
@@ -5553,91 +5557,91 @@
         },
         {
           "mes": "2025-01",
-          "valor": 75.48
+          "valor": 75.43
         },
         {
           "mes": "2025-02",
-          "valor": 75.78
+          "valor": 75.68
         },
         {
           "mes": "2025-03",
-          "valor": 75.55
+          "valor": 75.4
         },
         {
           "mes": "2025-04",
-          "valor": 75.62
+          "valor": 75.46
         },
         {
           "mes": "2025-05",
-          "valor": 75.75
+          "valor": 75.57
         },
         {
           "mes": "2025-06",
-          "valor": 76.3
+          "valor": 76.11
         },
         {
           "mes": "2025-07",
-          "valor": 77.17
+          "valor": 76.94
         },
         {
           "mes": "2025-08",
-          "valor": 77.31
+          "valor": 77.03
         },
         {
           "mes": "2025-09",
-          "valor": 77.84
+          "valor": 77.49
         },
         {
           "mes": "2025-10",
-          "valor": 78.29
+          "valor": 77.89
         },
         {
           "mes": "2025-11",
-          "valor": 78.95
+          "valor": 78.5
         },
         {
           "mes": "2025-12",
-          "valor": 78.64
+          "valor": 78.16
         },
         {
           "mes": "2026-01",
-          "valor": 78.69
+          "valor": 78.2
         },
         {
           "mes": "2026-02",
-          "valor": 79.12
+          "valor": 78.62
         },
         {
           "mes": "2026-03",
-          "valor": 79.88
+          "valor": 79.36
         },
         {
           "mes": "2026-04",
-          "valor": 80.1
+          "valor": 79.56
         },
         {
           "mes": "2026-05",
-          "valor": 81.04
+          "valor": 80.49
         },
         {
           "mes": "2026-06",
-          "valor": 81.95
+          "valor": 81.38
         },
         {
           "mes": "2026-07",
-          "valor": 82.55
+          "valor": 81.97
         },
         {
           "mes": "2026-08",
-          "valor": 82.93
+          "valor": 82.39
         },
         {
           "mes": "2026-09",
-          "valor": 82.95
+          "valor": 82.46
         },
         {
           "mes": "2026-10",
-          "valor": 83.7
+          "valor": 83.28
         }
       ]
     },
@@ -5752,10 +5756,10 @@
   },
   "tesouro": {
     "atual": {
-      "data": "2026-12-11",
-      "real": 7.53,
-      "prefixado": 14.36,
-      "implicita": 6.35,
+      "data": "2026-12-14",
+      "real": 7.54,
+      "prefixado": 14.32,
+      "implicita": 6.3,
       "venc_ipca": "2032-08-15",
       "venc_pre": "2032-01-01"
     },
@@ -6544,6 +6548,11 @@
         "data": "2026-12-11",
         "real": 7.53,
         "implicita": 6.35
+      },
+      {
+        "data": "2026-12-14",
+        "real": 7.54,
+        "implicita": 6.3
       }
     ]
   },
@@ -6553,40 +6562,36 @@
   },
   "fontes": {
     "selic_e_ipca": {
-      "ok": false,
-      "atualizado_em": "2026-12-11T08:26-03:00",
-      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
+      "ok": true,
+      "atualizado_em": "2026-12-15T12:56-03:00"
     },
     "inflacao_mensal": {
-      "ok": false,
-      "atualizado_em": "2026-12-11T08:26-03:00",
-      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados"
+      "ok": true,
+      "atualizado_em": "2026-12-15T12:56-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-12T08:44-03:00"
+      "atualizado_em": "2026-12-15T12:56-03:00"
     },
     "focus": {
-      "ok": true,
-      "atualizado_em": "2026-12-12T08:44-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-12T08:44-03:00",
+      "erro": "Focus incompleto ou com mais de 3 semanas"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-12T08:44-03:00"
+      "atualizado_em": "2026-12-15T12:56-03:00"
     },
     "economia": {
-      "ok": false,
-      "atualizado_em": "2026-12-11T08:26-03:00",
-      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados"
+      "ok": true,
+      "atualizado_em": "2026-12-15T12:56-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-12T08:44-03:00"
+      "atualizado_em": "2026-12-15T12:56-03:00"
     }
   },
   "erros": [
-    "selic_e_ipca: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados",
-    "inflacao_mensal: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados",
-    "economia: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados"
+    "focus: Focus incompleto ou com mais de 3 semanas"
   ]
 }
