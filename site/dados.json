@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-17T22:16-03:00",
+  "atualizado_em": "2026-12-18T22:03-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-17",
+    "data": "2026-12-18",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -4549,9 +4549,9 @@
   },
   "ibovespa": {
     "fonte": "B3",
-    "fechamento": 165026.19,
-    "data": "2026-12-17",
-    "var_ano": 2.42,
+    "fechamento": 165061.41,
+    "data": "2026-12-18",
+    "var_ano": 2.44,
     "maxima_12m": {
       "valor": 209066.9,
       "data": "2026-10-09"
@@ -4624,15 +4624,11 @@
       },
       {
         "ano": 2026,
-        "fechamento": 165026.19,
-        "retorno": 2.42
+        "fechamento": 165061.41,
+        "retorno": 2.44
       }
     ],
     "ultimos_dias": [
-      {
-        "data": "2026-11-05",
-        "valor": 166191.45
-      },
       {
         "data": "2026-11-06",
         "valor": 168498.45
@@ -4748,16 +4744,16 @@
       {
         "data": "2026-12-17",
         "valor": 165026.19
+      },
+      {
+        "data": "2026-12-18",
+        "valor": 165061.41
       }
     ],
     "volatilidade": {
       "janela": 21,
-      "atual": 26.21,
+      "atual": 25.84,
       "historico": [
-        {
-          "data": "2026-06-29",
-          "valor": 14.34
-        },
         {
           "data": "2026-06-30",
           "valor": 14.32
@@ -5233,18 +5229,22 @@
         {
           "data": "2026-12-17",
           "valor": 26.21
+        },
+        {
+          "data": "2026-12-18",
+          "valor": 25.84
         }
       ],
       "mediana_desde_2000": 21.89,
       "p90_desde_2000": 36.58,
-      "percentil_atual": 68.0,
+      "percentil_atual": 67.0,
       "maxima_desde_2000": 129.3
     }
   },
   "economia": {
     "dolar": {
-      "valor": 5.7256,
-      "data": "2026-12-17",
+      "valor": 5.6807,
+      "data": "2026-12-18",
       "historico": [
         {
           "mes": "2025-01",
@@ -5340,7 +5340,7 @@
         },
         {
           "mes": "2026-12",
-          "valor": 5.7256
+          "valor": 5.6807
         }
       ]
     },
@@ -6563,15 +6563,16 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-17T22:16-03:00"
+      "atualizado_em": "2026-12-18T22:03-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-17T22:16-03:00"
+      "atualizado_em": "2026-12-18T22:03-03:00"
     },
     "grupos_ipca": {
-      "ok": true,
-      "atualizado_em": "2026-12-17T22:16-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-17T22:16-03:00",
+      "erro": "Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786"
     },
     "focus": {
       "ok": false,
@@ -6580,18 +6581,21 @@
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-17T22:16-03:00"
+      "atualizado_em": "2026-12-18T22:03-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-17T22:16-03:00"
+      "atualizado_em": "2026-12-18T22:03-03:00"
     },
     "tesouro": {
-      "ok": true,
-      "atualizado_em": "2026-12-17T22:16-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-17T22:16-03:00",
+      "erro": "Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
     }
   },
   "erros": [
-    "focus: Focus incompleto ou com mais de 3 semanas"
+    "grupos_ipca: Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786",
+    "focus: Focus incompleto ou com mais de 3 semanas",
+    "tesouro: Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
   ]
 }
