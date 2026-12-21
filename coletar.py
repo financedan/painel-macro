@@ -254,10 +254,12 @@ def coletar_focus():
     """
     Medianas do Focus para este ano e os 2 seguintes, quanto mudaram na semana, a faixa
     das respostas (mínimo e máximo) e a trajetória semanal do último ano.
+    Depois da última reunião do Copom do ano, o BC para de coletar a Selic do ano corrente;
+    a partir daí o painel passa a mostrar os 3 anos seguintes.
     """
     print("Boletim Focus (Banco Central)...")
     hoje = hoje_br()
-    anos = [hoje.year, hoje.year + 1, hoje.year + 2]
+    anos = [hoje.year + k for k in range(4)]  # um a mais: o ano corrente pode sair no fim do ano
     desde = (hoje - timedelta(days=372)).isoformat()
 
     nomes = " or ".join(f"Indicador eq '{n}'" for n in INDICADORES_FOCUS)
@@ -281,6 +283,10 @@ def coletar_focus():
         l = linha_de.get((ind, ano, dia))
         # o boletim publica com 2 casas (5,2166 vira 5,22); a variação usa os valores já arredondados
         return arredondar(l["Mediana"]) if l else None
+
+    # se algum indicador já não tem o ano corrente na última coleta, o painel avança um ano
+    encerrado = any(med(ind, anos[0], data_atual.isoformat()) is None for ind in INDICADORES_FOCUS)
+    anos = anos[1:] if encerrado else anos[:3]
 
     tabela, historico = [], {}
     for indicador in INDICADORES_FOCUS:
