@@ -4,6 +4,7 @@ name: Atualizar dados
 on:
   schedule:
     - cron: "0 22 * * 1-5"   # 22h UTC = 19h de Brasília, de segunda a sexta (depois do fechamento da bolsa)
+    - cron: "17 11 * * 2-6"  # reserva às 8h17 de Brasília: o GitHub às vezes atrasa ou pula o horário da noite
   workflow_dispatch:           # cria o botão "Run workflow" para rodar na mão
 
 permissions:
