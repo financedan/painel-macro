@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-22T22:59-03:00",
+  "atualizado_em": "2026-12-23T14:54-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-22",
+    "data": "2026-12-23",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -5243,8 +5243,8 @@
   },
   "economia": {
     "dolar": {
-      "valor": 5.6635,
-      "data": "2026-12-22",
+      "valor": 5.6568,
+      "data": "2026-12-23",
       "historico": [
         {
           "mes": "2025-01",
@@ -5340,7 +5340,7 @@
         },
         {
           "mes": "2026-12",
-          "valor": 5.6635
+          "valor": 5.6568
         }
       ]
     },
@@ -5756,10 +5756,10 @@
   },
   "tesouro": {
     "atual": {
-      "data": "2026-12-21",
-      "real": 7.47,
-      "prefixado": 13.98,
-      "implicita": 6.06,
+      "data": "2026-12-22",
+      "real": 7.43,
+      "prefixado": 13.91,
+      "implicita": 6.03,
       "venc_ipca": "2032-08-15",
       "venc_pre": "2032-01-01"
     },
@@ -6550,9 +6550,9 @@
         "implicita": 6.09
       },
       {
-        "data": "2026-12-21",
-        "real": 7.47,
-        "implicita": 6.06
+        "data": "2026-12-22",
+        "real": 7.43,
+        "implicita": 6.03
       }
     ]
   },
@@ -6563,37 +6563,32 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-22T22:59-03:00"
+      "atualizado_em": "2026-12-23T14:54-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-22T22:59-03:00"
+      "atualizado_em": "2026-12-23T14:54-03:00"
     },
     "grupos_ipca": {
-      "ok": false,
-      "atualizado_em": "2026-12-22T17:43-03:00",
-      "erro": "Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786"
+      "ok": true,
+      "atualizado_em": "2026-12-23T14:54-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-22T22:59-03:00"
+      "atualizado_em": "2026-12-23T14:54-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-22T22:59-03:00"
+      "atualizado_em": "2026-12-23T14:54-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-22T22:59-03:00"
+      "atualizado_em": "2026-12-23T14:54-03:00"
     },
     "tesouro": {
-      "ok": false,
-      "atualizado_em": "2026-12-22T17:43-03:00",
-      "erro": "Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
+      "ok": true,
+      "atualizado_em": "2026-12-23T14:54-03:00"
     }
   },
-  "erros": [
-    "grupos_ipca: Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786",
-    "tesouro: Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
-  ]
+  "erros": []
 }
