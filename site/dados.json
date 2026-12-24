@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T14:54-03:00",
+  "atualizado_em": "2026-12-23T23:17-03:00",
   "selic": {
     "valor": 13.75,
     "data": "2026-12-23",
@@ -4549,9 +4549,9 @@
   },
   "ibovespa": {
     "fonte": "B3",
-    "fechamento": 165944.87,
-    "data": "2026-12-22",
-    "var_ano": 2.99,
+    "fechamento": 166987.43,
+    "data": "2026-12-23",
+    "var_ano": 3.64,
     "maxima_12m": {
       "valor": 209066.9,
       "data": "2026-10-09"
@@ -4624,15 +4624,11 @@
       },
       {
         "ano": 2026,
-        "fechamento": 165944.87,
-        "retorno": 2.99
+        "fechamento": 166987.43,
+        "retorno": 3.64
       }
     ],
     "ultimos_dias": [
-      {
-        "data": "2026-11-10",
-        "valor": 171336.99
-      },
       {
         "data": "2026-11-11",
         "valor": 172060.43
@@ -4748,16 +4744,16 @@
       {
         "data": "2026-12-22",
         "valor": 165944.87
+      },
+      {
+        "data": "2026-12-23",
+        "valor": 166987.43
       }
     ],
     "volatilidade": {
       "janela": 21,
-      "atual": 26.18,
+      "atual": 26.2,
       "historico": [
-        {
-          "data": "2026-07-02",
-          "valor": 13.54
-        },
         {
           "data": "2026-07-03",
           "valor": 11.15
@@ -5233,6 +5229,10 @@
         {
           "data": "2026-12-22",
           "valor": 26.18
+        },
+        {
+          "data": "2026-12-23",
+          "valor": 26.2
         }
       ],
       "mediana_desde_2000": 21.89,
@@ -6563,31 +6563,31 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-23T14:54-03:00"
+      "atualizado_em": "2026-12-23T23:17-03:00"
     }
   },
   "erros": []
