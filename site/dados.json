@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T23:13-03:00",
+  "atualizado_em": "2026-12-25T14:47-03:00",
   "selic": {
     "valor": 13.75,
     "data": "2026-12-24",
@@ -5765,11 +5765,6 @@
     },
     "historico": [
       {
-        "data": "2023-12-22",
-        "real": 5.17,
-        "implicita": 4.74
-      },
-      {
         "data": "2023-12-28",
         "real": 5.22,
         "implicita": 4.69
@@ -6562,38 +6557,36 @@
   },
   "fontes": {
     "selic_e_ipca": {
-      "ok": true,
-      "atualizado_em": "2026-12-24T23:13-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-24T23:13-03:00",
+      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-24T23:13-03:00"
+      "atualizado_em": "2026-12-25T14:47-03:00"
     },
     "grupos_ipca": {
-      "ok": false,
-      "atualizado_em": "2026-12-24T14:45-03:00",
-      "erro": "Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786"
+      "ok": true,
+      "atualizado_em": "2026-12-25T14:47-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-24T23:13-03:00"
+      "atualizado_em": "2026-12-25T14:47-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-24T23:13-03:00"
+      "atualizado_em": "2026-12-25T14:47-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-24T23:13-03:00"
+      "atualizado_em": "2026-12-25T14:47-03:00"
     },
     "tesouro": {
-      "ok": false,
-      "atualizado_em": "2026-12-24T14:45-03:00",
-      "erro": "Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
+      "ok": true,
+      "atualizado_em": "2026-12-25T14:47-03:00"
     }
   },
   "erros": [
-    "grupos_ipca: Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786",
-    "tesouro: Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
+    "selic_e_ipca: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
   ]
 }
