@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T14:47-03:00",
+  "atualizado_em": "2026-12-25T23:04-03:00",
   "selic": {
     "valor": 13.75,
     "data": "2026-12-24",
@@ -6563,27 +6563,27 @@
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-25T14:47-03:00"
+      "atualizado_em": "2026-12-25T23:04-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-25T14:47-03:00"
+      "atualizado_em": "2026-12-25T23:04-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-25T14:47-03:00"
+      "atualizado_em": "2026-12-25T23:04-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-25T14:47-03:00"
+      "atualizado_em": "2026-12-25T23:04-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-25T14:47-03:00"
+      "atualizado_em": "2026-12-25T23:04-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-25T14:47-03:00"
+      "atualizado_em": "2026-12-25T23:04-03:00"
     }
   },
   "erros": [
