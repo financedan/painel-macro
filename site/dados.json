@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-25T23:04-03:00",
+  "atualizado_em": "2026-12-26T13:52-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-24",
+    "data": "2026-12-26",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -6557,36 +6557,38 @@
   },
   "fontes": {
     "selic_e_ipca": {
-      "ok": false,
-      "atualizado_em": "2026-12-24T23:13-03:00",
-      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
+      "ok": true,
+      "atualizado_em": "2026-12-26T13:52-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-25T23:04-03:00"
+      "atualizado_em": "2026-12-26T13:52-03:00"
     },
     "grupos_ipca": {
-      "ok": true,
-      "atualizado_em": "2026-12-25T23:04-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-25T23:04-03:00",
+      "erro": "Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-25T23:04-03:00"
+      "atualizado_em": "2026-12-26T13:52-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-25T23:04-03:00"
+      "atualizado_em": "2026-12-26T13:52-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-25T23:04-03:00"
+      "atualizado_em": "2026-12-26T13:52-03:00"
     },
     "tesouro": {
-      "ok": true,
-      "atualizado_em": "2026-12-25T23:04-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-25T23:04-03:00",
+      "erro": "Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
     }
   },
   "erros": [
-    "selic_e_ipca: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
+    "grupos_ipca: Não consegui baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63,66,2265/p/last%201/c315/7170,7445,7486,7558,7625,7660,7712,7766,7786",
+    "tesouro: Não consegui baixar https://www.tesourotransparente.gov.br/ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/download/PrecoTaxaTesouroDireto.csv"
   ]
 }
