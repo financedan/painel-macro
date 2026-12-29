@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-29T01:09-03:00",
+  "atualizado_em": "2026-12-29T15:50-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-26",
+    "data": "2026-12-29",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -5243,8 +5243,8 @@
   },
   "economia": {
     "dolar": {
-      "valor": 5.6691,
-      "data": "2026-12-28",
+      "valor": 5.6797,
+      "data": "2026-12-29",
       "historico": [
         {
           "mes": "2025-01",
@@ -5340,7 +5340,7 @@
         },
         {
           "mes": "2026-12",
-          "valor": 5.6691
+          "valor": 5.6797
         }
       ]
     },
@@ -5448,10 +5448,6 @@
     "desemprego": {
       "historico": [
         {
-          "mes": "2024-11",
-          "valor": 6.1
-        },
-        {
           "mes": "2024-12",
           "valor": 6.2
         },
@@ -5542,6 +5538,10 @@
         {
           "mes": "2026-10",
           "valor": 5.1
+        },
+        {
+          "mes": "2026-11",
+          "valor": 5.0
         }
       ]
     },
@@ -5648,10 +5648,6 @@
     "igpm": {
       "historico": [
         {
-          "mes": "2024-12",
-          "valor": 6.54
-        },
-        {
           "mes": "2025-01",
           "valor": 6.75
         },
@@ -5742,11 +5738,15 @@
         {
           "mes": "2026-11",
           "valor": 6.26
+        },
+        {
+          "mes": "2026-12",
+          "valor": 6.73
         }
       ],
       "mes": {
-        "mes": "2026-11",
-        "valor": 1.24
+        "mes": "2026-12",
+        "valor": 0.43
       }
     },
     "tr_mes": {
@@ -5756,10 +5756,10 @@
   },
   "tesouro": {
     "atual": {
-      "data": "2026-12-23",
-      "real": 7.39,
-      "prefixado": 13.79,
-      "implicita": 5.96,
+      "data": "2026-12-28",
+      "real": 7.36,
+      "prefixado": 13.85,
+      "implicita": 6.05,
       "venc_ipca": "2032-08-15",
       "venc_pre": "2032-01-01"
     },
@@ -6548,6 +6548,11 @@
         "data": "2026-12-23",
         "real": 7.39,
         "implicita": 5.96
+      },
+      {
+        "data": "2026-12-28",
+        "real": 7.36,
+        "implicita": 6.05
       }
     ]
   },
@@ -6557,36 +6562,33 @@
   },
   "fontes": {
     "selic_e_ipca": {
-      "ok": false,
-      "atualizado_em": "2026-12-26T13:52-03:00",
-      "erro": "Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
+      "ok": true,
+      "atualizado_em": "2026-12-29T15:50-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-29T01:09-03:00"
+      "atualizado_em": "2026-12-29T15:50-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-29T01:09-03:00"
+      "atualizado_em": "2026-12-29T15:50-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-29T01:09-03:00"
+      "atualizado_em": "2026-12-29T15:50-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-29T01:09-03:00"
+      "atualizado_em": "2026-12-29T15:50-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-29T01:09-03:00"
+      "atualizado_em": "2026-12-29T15:50-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-29T01:09-03:00"
+      "atualizado_em": "2026-12-29T15:50-03:00"
     }
   },
-  "erros": [
-    "selic_e_ipca: Não consegui baixar https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados"
-  ]
+  "erros": []
 }
