@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-30T23:15-03:00",
+  "atualizado_em": "2026-12-31T15:46-03:00",
   "selic": {
     "valor": 13.75,
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "desde": "2026-09-17",
     "decisao": "2026-09-16",
     "anterior": 14.0,
@@ -5244,7 +5244,7 @@
   "economia": {
     "dolar": {
       "valor": 5.6768,
-      "data": "2026-12-30",
+      "data": "2026-12-31",
       "historico": [
         {
           "mes": "2025-01",
@@ -5756,19 +5756,14 @@
   },
   "tesouro": {
     "atual": {
-      "data": "2026-12-29",
-      "real": 7.42,
-      "prefixado": 13.92,
-      "implicita": 6.05,
+      "data": "2026-12-30",
+      "real": 7.35,
+      "prefixado": 13.79,
+      "implicita": 6.0,
       "venc_ipca": "2032-08-15",
       "venc_pre": "2032-01-01"
     },
     "historico": [
-      {
-        "data": "2023-12-28",
-        "real": 5.22,
-        "implicita": 4.69
-      },
       {
         "data": "2024-01-05",
         "real": 5.22,
@@ -6550,9 +6545,9 @@
         "implicita": 5.96
       },
       {
-        "data": "2026-12-29",
-        "real": 7.42,
-        "implicita": 6.05
+        "data": "2026-12-30",
+        "real": 7.35,
+        "implicita": 6.0
       }
     ]
   },
@@ -6563,31 +6558,31 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     },
     "ibovespa": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-30T23:15-03:00"
+      "atualizado_em": "2026-12-31T15:46-03:00"
     }
   },
   "erros": []
