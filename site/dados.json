@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T15:46-03:00",
+  "atualizado_em": "2026-12-31T23:30-03:00",
   "selic": {
     "valor": 13.75,
     "data": "2026-12-31",
@@ -6558,32 +6558,35 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "atualizado_em": "2026-12-31T23:30-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "atualizado_em": "2026-12-31T23:30-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "atualizado_em": "2026-12-31T23:30-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "atualizado_em": "2026-12-31T23:30-03:00"
     },
     "ibovespa": {
-      "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "ok": false,
+      "atualizado_em": "2026-12-31T15:46-03:00",
+      "erro": "Não consegui baixar https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6ICJJQk9WIiwgImxhbmd1YWdlIjogInB0LWJyIiwgInllYXIiOiAiMTk5NSJ9"
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "atualizado_em": "2026-12-31T23:30-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2026-12-31T15:46-03:00"
+      "atualizado_em": "2026-12-31T23:30-03:00"
     }
   },
-  "erros": []
+  "erros": [
+    "ibovespa: Não consegui baixar https://sistemaswebb3-listados.b3.com.br/indexStatisticsProxy/IndexCall/GetPortfolioDay/eyJpbmRleCI6ICJJQk9WIiwgImxhbmd1YWdlIjogInB0LWJyIiwgInllYXIiOiAiMTk5NSJ9"
+  ]
 }
