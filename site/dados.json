@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T15:52-03:00",
+  "atualizado_em": "2027-01-01T23:28-03:00",
   "selic": {
     "valor": 13.75,
     "data": "2027-01-01",
@@ -6409,19 +6409,19 @@
   "fontes": {
     "selic_e_ipca": {
       "ok": true,
-      "atualizado_em": "2027-01-01T15:52-03:00"
+      "atualizado_em": "2027-01-01T23:28-03:00"
     },
     "inflacao_mensal": {
       "ok": true,
-      "atualizado_em": "2027-01-01T15:52-03:00"
+      "atualizado_em": "2027-01-01T23:28-03:00"
     },
     "grupos_ipca": {
       "ok": true,
-      "atualizado_em": "2027-01-01T15:52-03:00"
+      "atualizado_em": "2027-01-01T23:28-03:00"
     },
     "focus": {
       "ok": true,
-      "atualizado_em": "2027-01-01T15:52-03:00"
+      "atualizado_em": "2027-01-01T23:28-03:00"
     },
     "ibovespa": {
       "ok": false,
@@ -6430,11 +6430,11 @@
     },
     "economia": {
       "ok": true,
-      "atualizado_em": "2027-01-01T15:52-03:00"
+      "atualizado_em": "2027-01-01T23:28-03:00"
     },
     "tesouro": {
       "ok": true,
-      "atualizado_em": "2027-01-01T15:52-03:00"
+      "atualizado_em": "2027-01-01T23:28-03:00"
     }
   },
   "erros": [
